@@ -1,5 +1,5 @@
 name: logix-ops-triage-v2
-description: Candidate cải thiện độ chính xác priority bằng luật và ví dụ rõ ràng.
+description: Candidate cải thiện độ chính xác priority bằng luật và ví dụ rõ ràng (CI retrospective verification).
 commit_message: "feat: clarify priority decision rules"
 model: logix-mini
 params:
