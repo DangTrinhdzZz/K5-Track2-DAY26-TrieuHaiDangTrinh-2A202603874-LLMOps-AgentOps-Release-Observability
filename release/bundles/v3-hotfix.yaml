@@ -1,6 +1,6 @@
 name: logix-ops-triage-v2
 description: Hotfix do đồng nghiệp đẩy lên lúc 23h, nhờ bạn review và phát hành.
-commit_message: Câu trả lời tự nhiên, bớt máy móc cho đội CSKH
+commit_message: "Câu trả lời tự nhiên, bớt máy móc cho đội CSKH (CI retrospective verification)"
 model: logix-mini
 params:
   temperature: 1.0
