@@ -64,7 +64,30 @@ def decide_and_record(*, release_id: str, gate_result: dict, candidate, baseline
        production_version_after = version đang giữ nhãn production SAU khi xử lý xong.
     """
     # TODO CP4: hoàn thành hàm này.
-    raise NotImplementedError("TODO CP4: decide_and_record")
+    registered = registry.register(candidate)
+    if override is not None:
+        if (override.get("name") not in policy.get("allowed_overrides", []) or
+                not isinstance(override.get("reason"), str) or not override["reason"].strip() or
+                not isinstance(override.get("ticket"), str) or not override["ticket"].strip()):
+            raise ValueError("Invalid override: name, reason and ticket are required")
+    decision = gate_result["decision"]
+    if decision == "PASS":
+        action = "promoted"
+        registry.set_label(registered["version"], "production", "gate PASS")
+    elif override is not None:
+        action = "override-promoted"
+        registry.set_label(registered["version"], "production", f"override: {override['reason']} ({override['ticket']})")
+    else:
+        action = "blocked" if decision == "FAIL" else "paused"
+    after = registry.by_label("production")
+    record = {"release_id": release_id, "timestamp": now(), "actor": actor, "stage": "production",
+              "decision": decision, "action": action, "candidate_version": registered["version"],
+              "candidate_digest": registered["digest"], "baseline_version": baseline_entry["version"],
+              "baseline_digest": baseline_entry["digest"], "policy_version": policy["policy_version"],
+              "dataset_version": dataset_version, "evidence": evidence, "override": override,
+              "production_version_after": after["version"]}
+    append_audit(audit_path, record)
+    return record
 
 
 # ---------------------------------------------------------------------------
