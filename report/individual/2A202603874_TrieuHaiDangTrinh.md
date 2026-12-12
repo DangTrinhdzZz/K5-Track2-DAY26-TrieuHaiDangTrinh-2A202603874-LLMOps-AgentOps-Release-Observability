@@ -49,3 +49,11 @@ Cần learner bổ sung screenshot/trace ID CP1, gate/release live evidence, PR/
 ## 10. Tài liệu và AI-use disclosure
 
 Đã tham khảo README.md, CHECKPOINTS.md, RUBRIC.md, RULES.md và tài liệu SDK trong repository. AI hỗ trợ triển khai, kiểm thử, debug và rà soát; learner chịu trách nhiệm kiểm tra, giải thích và xác nhận nội dung trước khi nộp.
+
+## Phụ lục xác minh Phase 3
+
+- Langfuse `auth_check=True`; CP1 dừng tại Example 1 trong `runner.run()` sau khi in tiêu đề, không tạo trace ID đã xác minh. Không tiếp tục live request vì cần rotation credential sau lần lộ secret trước đó.
+- Model cấu hình tồn tại trong Gemini Models API; nguyên nhân treo chưa phân biệt được giữa generation/network/export mà không dùng credential mới đã rotate.
+- Formal lifecycle offline cô lập: `rel-82d0ba8832 paused` → `rel-2e339ba74f promoted` → `rel-912d4353ae blocked` → `rel-701ad7a6ee override-promoted` → `rel-ee74e2324a rolled-back`. Artifact ở `submission/evidence/formal-lifecycle/`; production cuối cùng v2.
+- Audit formal có `judge_timeout=0.3`, coverage 70%, nên quyết định INCONCLUSIVE/paused đúng policy. Các report formal đều được sinh bởi CLI trong workspace tạm, không chỉnh tay.
+- GitHub PR/Actions evidence và live Langfuse trace evidence chưa có; cần learner rotate keys, chạy lại CP1/CP2–CP5 live và bổ sung URL/screenshot thật.
