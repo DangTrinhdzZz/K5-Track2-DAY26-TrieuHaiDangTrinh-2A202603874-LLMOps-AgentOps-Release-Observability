@@ -57,3 +57,11 @@ Cần learner bổ sung screenshot/trace ID CP1, gate/release live evidence, PR/
 - Formal lifecycle offline cô lập: `rel-82d0ba8832 paused` → `rel-2e339ba74f promoted` → `rel-912d4353ae blocked` → `rel-701ad7a6ee override-promoted` → `rel-ee74e2324a rolled-back`. Artifact ở `submission/evidence/formal-lifecycle/`; production cuối cùng v2.
 - Audit formal có `judge_timeout=0.3`, coverage 70%, nên quyết định INCONCLUSIVE/paused đúng policy. Các report formal đều được sinh bởi CLI trong workspace tạm, không chỉnh tay.
 - GitHub PR/Actions evidence và live Langfuse trace evidence chưa có; cần learner rotate keys, chạy lại CP1/CP2–CP5 live và bổ sung URL/screenshot thật.
+
+## Phụ lục CI/CD Phase 4
+
+- PR candidate retrospective: https://github.com/DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/pull/2
+- Green workflow run: https://github.com/DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/actions/runs/48964167120 — manual dispatch, PASS; log tại `submission/evidence/ci-green-run-48964167120.log`.
+- PR hotfix retrospective: https://github.com/DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/pull/3
+- Red workflow run: https://github.com/DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/actions/runs/48964311092 — manual dispatch, FAIL tại `score_drop`; log tại `submission/evidence/ci-red-run-48964311092.log`.
+- PR #1 được đóng vì base-branch experiment không tạo check; không dùng làm evidence PASS.

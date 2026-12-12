@@ -1,0 +1,239 @@
+﻿gate	Set up job	﻿2026-12-12T10:37:51.8004032Z Current runner version: '2.338.2'
+gate	Set up job	2026-12-12T10:37:51.8030278Z ##[group]Runner Image Provisioner
+gate	Set up job	2026-12-12T10:37:51.8031236Z Hosted Compute Agent
+gate	Set up job	2026-12-12T10:37:51.8031924Z Version: 20261111.635
+gate	Set up job	2026-12-12T10:37:51.8032706Z Commit: b8a594ea514ff44cadb5342986c68b1eac6e22ed
+gate	Set up job	2026-12-12T10:37:51.8033488Z Build Date: 2026-11-11T01:49:01Z
+gate	Set up job	2026-12-12T10:37:51.8034236Z Worker ID: {c9200d38-dd6d-44b8-a3b4-a0c83f9f3dc6}
+gate	Set up job	2026-12-12T10:37:51.8035347Z Region: northcentralus
+gate	Set up job	2026-12-12T10:37:51.8035972Z Cloud: Azure
+gate	Set up job	2026-12-12T10:37:51.8036586Z ##[endgroup]
+gate	Set up job	2026-12-12T10:37:51.8038010Z ##[group]Operating System
+gate	Set up job	2026-12-12T10:37:51.8038632Z Ubuntu
+gate	Set up job	2026-12-12T10:37:51.8039284Z 26.04.1
+gate	Set up job	2026-12-12T10:37:51.8039919Z LTS
+gate	Set up job	2026-12-12T10:37:51.8040510Z ##[endgroup]
+gate	Set up job	2026-12-12T10:37:51.8041094Z ##[group]Runner Image
+gate	Set up job	2026-12-12T10:37:51.8041702Z Image: ubuntu-26.04
+gate	Set up job	2026-12-12T10:37:51.8042397Z Version: 20261129.15.1
+gate	Set up job	2026-12-12T10:37:51.8043492Z Included Software: https://github.com/actions/runner-images/blob/ubuntu26/20261129.15/images/ubuntu/Ubuntu2604-Readme.md
+gate	Set up job	2026-12-12T10:37:51.8045466Z Image Release: https://github.com/actions/runner-images/releases/tag/ubuntu26%2F20261129.15
+gate	Set up job	2026-12-12T10:37:51.8046452Z ##[endgroup]
+gate	Set up job	2026-12-12T10:37:51.8047816Z ##[group]GITHUB_TOKEN Permissions
+gate	Set up job	2026-12-12T10:37:51.8049692Z Contents: read
+gate	Set up job	2026-12-12T10:37:51.8050435Z Metadata: read
+gate	Set up job	2026-12-12T10:37:51.8051030Z Packages: read
+gate	Set up job	2026-12-12T10:37:51.8051654Z ##[endgroup]
+gate	Set up job	2026-12-12T10:37:51.8053707Z Secret source: Actions
+gate	Set up job	2026-12-12T10:37:51.8055428Z Cache mode: write
+gate	Set up job	2026-12-12T10:37:51.8056266Z Prepare workflow directory
+gate	Set up job	2026-12-12T10:37:51.8402658Z Prepare all required actions
+gate	Set up job	2026-12-12T10:37:51.8474377Z Getting action download info
+gate	Set up job	2026-12-12T10:37:52.1576488Z Download action repository 'actions/checkout@v4' (SHA:11d5960a326750d5838078e36cf38b85af677262)
+gate	Set up job	2026-12-12T10:37:52.2424103Z Download action repository 'actions/setup-python@v5' (SHA:a26af69be951a213d495a4c3e4e4022e16d87065)
+gate	Set up job	2026-12-12T10:37:52.4573847Z Complete job name: gate
+gate	Run actions/checkout@v4	﻿2026-12-12T10:37:52.5437556Z ##[group]Run actions/checkout@v4
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5438404Z with:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5438843Z   fetch-depth: 0
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5439810Z   repository: DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5444227Z   token: ***
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5444695Z   ssh-strict: true
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5445336Z   ssh-user: git
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5445798Z   persist-credentials: true
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5446302Z   clean: true
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5446757Z   sparse-checkout-cone-mode: true
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5447292Z   fetch-tags: false
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5447748Z   show-progress: true
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5448222Z   lfs: false
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5448654Z   submodules: false
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5449128Z   set-safe-directory: true
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5449659Z   allow-unsafe-pr-checkout: false
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.5450379Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.7984579Z Syncing repository: DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.7990050Z ##[group]Getting Git version info
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.7992544Z Working directory is '/home/runner/work/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability'
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.7995871Z [command]/usr/bin/git version
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.7996519Z git version 2.56.1
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8016501Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8032473Z Temporarily overriding HOME='/home/runner/work/_temp/0e81809b-9211-4363-8f97-9131ca632a1e' before making global git config changes
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8034904Z Adding repository directory to the temporary git global config as a safe directory
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8039148Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8115769Z Deleting the contents of '/home/runner/work/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability'
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8120532Z ##[group]Initializing the repository
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8127505Z [command]/usr/bin/git init /home/runner/work/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8253950Z hint: Using 'master' as the name for the initial branch. This default branch name
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8256591Z hint: will change to "main" in Git 3.0. To configure the initial branch name
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8258994Z hint: to use in all of your new repositories, which will suppress this warning,
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8260922Z hint: call:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8261942Z hint:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8262999Z hint: 	git config --global init.defaultBranch <name>
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8264332Z hint:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8265775Z hint: Names commonly chosen instead of 'master' are 'main', 'trunk' and
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8267720Z hint: 'development'. The just-created branch can be renamed via this command:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8269329Z hint:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8270259Z hint: 	git branch -m <name>
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8271296Z hint:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8272618Z hint: Disable this message with "git config set advice.defaultBranchName false"
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8279910Z Initialized empty Git repository in /home/runner/work/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/.git/
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8307723Z [command]/usr/bin/git remote add origin https://github.com/DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8387433Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8389238Z ##[group]Disabling automatic garbage collection
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8391313Z [command]/usr/bin/git config --local gc.auto 0
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8446051Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8447583Z ##[group]Setting up auth
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8449105Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.8499345Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9100893Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9146337Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9475617Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9513215Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9826205Z [command]/usr/bin/git config --local http.https://github.com/.extraheader AUTHORIZATION: basic ***
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9867871Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9869037Z ##[group]Fetching the repository
+gate	Run actions/checkout@v4	2026-12-12T10:37:52.9877162Z [command]/usr/bin/git -c protocol.version=2 fetch --prune --no-recurse-submodules origin +refs/heads/*:refs/remotes/origin/* +refs/tags/*:refs/tags/*
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3267355Z From https://github.com/DangTrinhdzZz/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3270392Z  * [new branch]      ci-evidence-baseline -> origin/ci-evidence-baseline
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3285814Z  * [new branch]      ci-evidence-candidate-v2 -> origin/ci-evidence-candidate-v2
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3287710Z  * [new branch]      ci-evidence-main-v2  -> origin/ci-evidence-main-v2
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3289470Z  * [new branch]      main                 -> origin/main
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3292367Z [command]/usr/bin/git branch --list --remote origin/ci-evidence-main-v2
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3315111Z   origin/ci-evidence-main-v2
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3324355Z [command]/usr/bin/git rev-parse refs/remotes/origin/ci-evidence-main-v2
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3350404Z 92a794d9fd18dd370d872dca58b62e9e848db6a7
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3357068Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3359354Z ##[group]Determining the checkout info
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3361853Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3363493Z [command]/usr/bin/git sparse-checkout disable
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3423178Z [command]/usr/bin/git config --local --unset-all extensions.worktreeConfig
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3458364Z ##[group]Checking out the ref
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3460632Z [command]/usr/bin/git checkout --progress --force -B ci-evidence-main-v2 refs/remotes/origin/ci-evidence-main-v2
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3553665Z Switched to a new branch 'ci-evidence-main-v2'
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3560073Z branch 'ci-evidence-main-v2' set up to track 'origin/ci-evidence-main-v2'.
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3566658Z ##[endgroup]
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3612564Z [command]/usr/bin/git log -1 --format=%H
+gate	Run actions/checkout@v4	2026-12-12T10:37:53.3640630Z 92a794d9fd18dd370d872dca58b62e9e848db6a7
+gate	Run actions/setup-python@v5	﻿2026-12-12T10:37:53.4028852Z ##[group]Run actions/setup-python@v5
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4030139Z with:
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4031063Z   python-version: 3.11
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4032132Z   check-latest: false
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4042063Z   token: ***
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4043051Z   update-environment: true
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4044199Z   allow-prereleases: false
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4045417Z   freethreaded: false
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.4046437Z ##[endgroup]
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.5423678Z ##[group]Installed versions
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.5543787Z (node:2417) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.5548169Z (Use `node --trace-deprecation ...` to show where the warning was created)
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.5550461Z Successfully set up CPython (3.11.18)
+gate	Run actions/setup-python@v5	2026-12-12T10:37:53.5552766Z ##[endgroup]
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	﻿2026-12-12T10:37:53.5739102Z ##[group]Run pip install "pyyaml>=6.0" "python-dotenv>=1.0" "pytest>=8.0"
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5741295Z ^[[36;1mpip install "pyyaml>=6.0" "python-dotenv>=1.0" "pytest>=8.0"^[[0m
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5963685Z shell: /usr/bin/bash -e {0}
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5966064Z env:
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5967882Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5970585Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5973273Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5975813Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5978214Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5980754Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:53.5982895Z ##[endgroup]
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.8080842Z Collecting pyyaml>=6.0
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.8294439Z   Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.3 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.8426189Z Collecting python-dotenv>=1.0
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.8460958Z   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.8805934Z Collecting pytest>=8.0
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.8840630Z   Downloading pytest-9.2.0-py3-none-any.whl.metadata (7.9 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.8959027Z Collecting iniconfig>=2 (from pytest>=8.0)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9002256Z   Downloading iniconfig-2.3.1-py3-none-any.whl.metadata (2.8 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9129886Z Collecting packaging>=24 (from pytest>=8.0)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9162251Z   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9268029Z Collecting pluggy<2,>=1.6 (from pytest>=8.0)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9301326Z   Downloading pluggy-1.7.0-py3-none-any.whl.metadata (5.0 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9449212Z Collecting pygments>=2.15 (from pytest>=8.0)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9483623Z   Downloading pygments-2.21.0-py3-none-any.whl.metadata (2.5 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:56.9556607Z Downloading pyyaml-6.0.4-cp311-cp311-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (828 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0092446Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 828.0/828.0 kB 164.6 MB/s  0:00:00
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0126532Z Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0177202Z Downloading pytest-9.2.0-py3-none-any.whl (411 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0237949Z Downloading pluggy-1.7.0-py3-none-any.whl (27 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0287951Z Downloading iniconfig-2.3.1-py3-none-any.whl (7.6 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0338115Z Downloading packaging-26.4-py3-none-any.whl (140 kB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0393749Z Downloading pygments-2.21.0-py3-none-any.whl (1.3 MB)
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.0452867Z    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 262.0 MB/s  0:00:00
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:57.2836190Z Installing collected packages: pyyaml, python-dotenv, pygments, pluggy, packaging, iniconfig, pytest
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:58.3734925Z 
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:58.3747456Z Successfully installed iniconfig-2.3.1 packaging-26.4 pluggy-1.7.0 pygments-2.21.0 pytest-9.2.0 python-dotenv-1.2.4 pyyaml-6.0.4
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:58.3759097Z 
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:58.3759457Z [notice] A new release of pip is available: 26.3 -> 26.3.1
+gate	Cài thư viện lõi (không cần ADK/Langfuse)	2026-12-12T10:37:58.3759919Z [notice] To update, run: pip install --upgrade pip
+gate	Test công khai	﻿2026-12-12T10:37:58.4344238Z ##[group]Run pytest -q
+gate	Test công khai	2026-12-12T10:37:58.4344565Z ^[[36;1mpytest -q^[[0m
+gate	Test công khai	2026-12-12T10:37:58.4383025Z shell: /usr/bin/bash -e {0}
+gate	Test công khai	2026-12-12T10:37:58.4383334Z env:
+gate	Test công khai	2026-12-12T10:37:58.4383619Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Test công khai	2026-12-12T10:37:58.4384080Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+gate	Test công khai	2026-12-12T10:37:58.4384512Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Test công khai	2026-12-12T10:37:58.4385193Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Test công khai	2026-12-12T10:37:58.4385663Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Test công khai	2026-12-12T10:37:58.4386058Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+gate	Test công khai	2026-12-12T10:37:58.4386395Z ##[endgroup]
+gate	Test công khai	2026-12-12T10:37:58.9561253Z ............                                                             [100%]
+gate	Test công khai	2026-12-12T10:37:58.9561901Z 12 passed in 0.05s
+gate	Eval gate cho các bundle trong PR	﻿2026-12-12T10:37:58.9811951Z ##[group]Run if [ -n "$INPUT_CANDIDATE" ]; then
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9812353Z ^[[36;1mif [ -n "$INPUT_CANDIDATE" ]; then^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9812653Z ^[[36;1m  files="$INPUT_CANDIDATE"^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9812917Z ^[[36;1melse^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9813370Z ^[[36;1m  files=$(git diff --name-only --diff-filter=AM "origin/$BASE_REF...HEAD" -- 'release/bundles/*.yaml')^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9813872Z ^[[36;1mfi^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9814290Z ^[[36;1mif [ -z "$files" ]; then echo "PR không thêm/sửa bundle nào -> bỏ qua gate"; exit 0; fi^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9814957Z ^[[36;1mstatus=0^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9815221Z ^[[36;1mfor f in $files; do^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9815473Z ^[[36;1m  echo "::group::gate $f"^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9815807Z ^[[36;1m  python src/run.py ci --candidate "$f" || status=$?^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9816158Z ^[[36;1m  echo "::endgroup::"^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9816406Z ^[[36;1mdone^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9816711Z ^[[36;1m# exit 1 = FAIL, 2 = INCONCLUSIVE: cả hai đều chặn merge^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9817112Z ^[[36;1mexit $status^[[0m
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9853264Z shell: /usr/bin/bash -e {0}
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9853531Z env:
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9853811Z   pythonLocation: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9854257Z   PKG_CONFIG_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib/pkgconfig
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9854713Z   Python_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9855285Z   Python2_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9855659Z   Python3_ROOT_DIR: /opt/hostedtoolcache/Python/3.11.18/x64
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9856243Z   LD_LIBRARY_PATH: /opt/hostedtoolcache/Python/3.11.18/x64/lib
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9856593Z   INPUT_CANDIDATE: release/bundles/v2.yaml
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9856867Z   BASE_REF: 
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9857070Z ##[endgroup]
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:58.9915958Z ##[group]gate release/bundles/v2.yaml
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0753143Z baseline  v1 sha256:417e8368e80dc27a
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0754712Z   n=20 (chấm 20, coverage 100.0%) | score 68.3% [cat 90.0%, pri 55.0%, esc 60.0%] | json_valid 95.0% | tool_err 0.0% | p95 1074 ms | cost/item $0.000064
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0755842Z candidate v2.yaml sha256:f372ada61a83b503
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0756847Z   n=20 (chấm 20, coverage 100.0%) | score 80.0% [cat 95.0%, pri 55.0%, esc 90.0%] | json_valid 95.0% | tool_err 0.0% | p95 1116 ms | cost/item $0.000080
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0757560Z 
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0757698Z GATE (gate-v1): PASS
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0758058Z   [OK ] json_valid_rate          0.9500 >= 0.95
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0758506Z   [OK ] tool_error_rate          0.0000 <= 0.05
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0758988Z   [OK ] score_drop              -0.1167 <= 0.02
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0759416Z   [OK ] p95_latency_ratio        1.0391 <= 1.3
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0759840Z   [OK ] cost_ratio               1.2500 <= 2.0
+gate	Eval gate cho các bundle trong PR	2026-12-12T10:37:59.0856886Z ##[endgroup]
+gate	Post Run actions/setup-python@v5	﻿2026-12-12T10:37:59.0960280Z Post job cleanup.
+gate	Post Run actions/setup-python@v5	2026-12-12T10:37:59.2172287Z (node:2456) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+gate	Post Run actions/setup-python@v5	2026-12-12T10:37:59.2173087Z (Use `node --trace-deprecation ...` to show where the warning was created)
+gate	Post Run actions/checkout@v4	﻿2026-12-12T10:37:59.2345272Z Post job cleanup.
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3255543Z [command]/usr/bin/git version
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3298944Z git version 2.56.1
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3336492Z Temporarily overriding HOME='/home/runner/work/_temp/a3836354-8262-43bd-a70e-566ddb29da49' before making global git config changes
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3338099Z Adding repository directory to the temporary git global config as a safe directory
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3343066Z [command]/usr/bin/git config --global --add safe.directory /home/runner/work/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability/K5-Track2-DAY26-TrieuHaiDangTrinh-2A202603874-LLMOps-AgentOps-Release-Observability
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3387386Z [command]/usr/bin/git config --local --name-only --get-regexp core\.sshCommand
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3428585Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'core\.sshCommand' && git config --local --unset-all 'core.sshCommand' || :"
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3773895Z [command]/usr/bin/git config --local --name-only --get-regexp http\.https\:\/\/github\.com\/\.extraheader
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3808751Z http.https://github.com/.extraheader
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3817876Z [command]/usr/bin/git config --local --unset-all http.https://github.com/.extraheader
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.3860801Z [command]/usr/bin/git submodule foreach --recursive sh -c "git config --local --name-only --get-regexp 'http\.https\:\/\/github\.com\/\.extraheader' && git config --local --unset-all 'http.https://github.com/.extraheader' || :"
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.4218686Z [command]/usr/bin/git config --local --name-only --get-regexp ^includeIf\.gitdir:
+gate	Post Run actions/checkout@v4	2026-12-12T10:37:59.4261302Z [command]/usr/bin/git submodule foreach --recursive git config --local --show-origin --name-only --get-regexp remote.origin.url
+gate	Complete job	﻿2026-12-12T10:37:59.4723053Z Cleaning up orphan processes
+gate	Complete job	2026-12-12T10:37:59.5154661Z ##[warning]Node.js 20 is deprecated. The following actions target Node.js 20 but are being forced to run on Node.js 24: actions/checkout@v4, actions/setup-python@v5. For more information see: https://github.blog/changelog/2025-09-19-deprecation-of-node-20-on-github-actions-runners/
